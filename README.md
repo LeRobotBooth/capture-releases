@@ -1,6 +1,6 @@
 # Capture Photo Booth: AI Photo Booth Software for Windows
 
-**Capture** is professional photo booth software for Windows, made by Le Robot Booth for photo booth operators, event companies, wedding and party rentals, brand activations and experiential marketing agencies. Run a DSLR, mirrorless or webcam photo booth with AI photo styles, a talking AI robot assistant, instant QR code and email sharing, printing, a live event slideshow, and client-ready event statistics, all from one Windows app.
+**Capture** is professional photo booth software for Windows, made by Le Robot Booth for photo booth operators, event companies, wedding and party rentals, brand activations and experiential marketing agencies. Run a DSLR, mirrorless or webcam photo booth with AI photo styles, a talking AI robot assistant, instant QR code and email sharing, printing, pay-per-photo guest payments, a live event slideshow, and client-ready event statistics, all from one Windows app.
 
 Your photos, your cloud storage and your AI keys stay yours: Capture connects to your own storage and AI accounts at their published prices, with no markup and no middleman. The booth keeps working offline when venue Wi-Fi drops.
 
@@ -37,6 +37,7 @@ Your photos, your cloud storage and your AI keys stay yours: Capture connects to
 - **Email sharing** with your own email account, plus an optional opt-in to collect guest emails for your client's mailing list.
 - **Live Slideshow**: show shared event photos on a projector, TV or tablet as they come in. Sign in to your account, choose the event, enter its password. Encrypted end to end, so only you can open it.
 - **Dye-sublimation photo printing**: prints fill 4x6 paper in the right orientation, with optional multiple copies per guest. Tested with DNP printers.
+- **Guest payments**: charge guests per photo with your own Stripe account. Guests scan a QR code and pay on their phone; the photo, its prints and its AI styles unlock on the booth by themselves, and the money goes straight to you.
 - **On-screen keyboard** for guests (QWERTY and AZERTY).
 
 ### Built for live events
@@ -44,7 +45,7 @@ Your photos, your cloud storage and your AI keys stay yours: Capture connects to
 - **Back to the camera automatically** after a set time on the photo screen.
 - **Keeps running all night**: recovers from camera hiccups, keeps memory flat over long events, and saves events safely.
 - **Works offline**: capture and printing carry on without internet, and QR sharing picks up again as soon as the connection returns.
-- **Admin lock**: a password keeps guests out of the operator settings.
+- **Admin lock** (Pro): a password protects the booth and Capture itself, so guests stay out of your settings and photos. Forgot it? Unlock with your licence key.
 - **Keep Screen Awake**: no sleep, screensaver or lock screen mid-event.
 - **Update notices** when a new version is available.
 
@@ -58,6 +59,7 @@ Your photos, your cloud storage and your AI keys stay yours: Capture connects to
 ### Privacy first
 - Photos are stored on the booth and in **your own cloud storage**, never on our servers.
 - Slideshow event names and photo lists are encrypted on the booth with your password.
+- Guest payments go straight from the guest to your Stripe account. Card details are entered on Stripe's page and never touch the booth.
 - API keys and passwords are encrypted on the booth computer and hidden on screen.
 - Robot Talk statistics are counts only: what guests say is not stored.
 
@@ -75,13 +77,19 @@ Photo booth rental businesses, wedding and event photographers, corporate event 
 ## Install or update
 1. Download `CapturePhotoBooth_Setup_vX.Y.Z.exe` from the [latest release](https://github.com/LeRobotBooth/capture-releases/releases/latest).
 2. Run it. Updating installs over the existing version and keeps your events, photos, templates and settings.
-3. Enter your licence key in Capture. Without a licence, photos carry a watermark. A **Pro licence** (monthly or annual) removes it and unlocks the Live Slideshow.
+3. Enter your licence key in Capture. Without a licence, photos carry a watermark. A **Pro licence** (monthly or annual) removes it and unlocks the Live Slideshow and the admin lock.
 
 Each release lists the installer's SHA-256 checksum so you can verify your download.
 
 ---
 
 ## Release notes
+
+### [1.1.1](https://github.com/LeRobotBooth/capture-releases/releases/tag/v1.1.1)
+- **Guest payments**: charge guests per photo with your own Stripe account, paid by QR code on their phone. Off by default.
+- **Admin lock for the whole app** (Pro): opening Capture asks for the password too; forgotten passwords are recovered with your licence key.
+- **Faster galleries** for events with hundreds of photos.
+- Fixes: AI photos no longer show the frame twice; smoother event page; reliable corner tap to leave the booth; confirmation before deleting an event.
 
 ### [1.1.0](https://github.com/LeRobotBooth/capture-releases/releases/tag/v1.1.0)
 - **Live Slideshow** (Pro): encrypted live event slideshow on any screen, opened from your Capture account.
