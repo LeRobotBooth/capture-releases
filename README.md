@@ -18,10 +18,10 @@ Your photos, your cloud storage and your AI keys stay yours: Capture connects to
 
 ### AI robot assistant and voice
 - **Robot Talk**: a talking AI assistant that greets guests, answers questions about your event in the persona you write, and takes a photo when a guest asks for one out loud.
-- **Proactive greeting**: the booth notices when someone walks up and welcomes them.
+- **Proactive greeting**: the booth notices when someone walks up and welcomes them, once per visit.
 - **Natural offline voices**: built-in text-to-speech works without internet, with more voices available to download.
 - **Voice-only mode**: run Capture as a standalone AI voice assistant kiosk with no camera.
-- **Spoken one-liners** before and after each photo.
+- **Spoken one-liners** before and after each photo, with several phrases picked at random.
 
 ### Cameras and capture
 - **Canon EOS and PowerShot** DSLR and mirrorless cameras with full live view and tethered capture.
@@ -84,6 +84,10 @@ Each release lists the installer's SHA-256 checksum so you can verify your downl
 ---
 
 ## Release notes
+
+### [1.1.2](https://github.com/LeRobotBooth/capture-releases/releases/tag/v1.1.2)
+- **Automatic greeting** now works with Always Listening, and greets each visitor once.
+- **Random phrases**: the greeting and photo one-liners can hold several options, separated by `|`.
 
 ### [1.1.1](https://github.com/LeRobotBooth/capture-releases/releases/tag/v1.1.1)
 - **Guest payments**: charge guests per photo with your own Stripe account, paid by QR code on their phone. Off by default.
