@@ -13,7 +13,7 @@ Your photos, your cloud storage and your AI keys stay yours: Capture connects to
 ### AI photo booth
 - **AI photo styles**: guests pick a style and get an AI version of their photo, in your event's frame. Build your own style library or start from ready-made templates.
 - **Your choice of AI image model**: OpenAI GPT Image 2.6 (Sunburst and Flare), Google Gemini Nano Banana Pro, Nano Banana 2 and Nano Banana, Black Forest Labs FLUX.1 Kontext, Stability AI, Ideogram, Replicate and other compatible services.
-- **No waiting at the booth**: AI photos are created in the background while the next guest takes their photo. Each finished AI photo is revealed full screen next to the original, ready to print or share.
+- **No waiting at the booth**: AI photos are created in the background while the next guest takes their photo. Each finished AI photo is revealed full screen next to the original, ready to print or share, and a bright "ready" button brings guests straight to it.
 - **Cost control**: use your own AI provider keys at their published rates. AI use is tracked per event, by style and by model.
 
 ### AI robot assistant and voice
@@ -35,7 +35,7 @@ Your photos, your cloud storage and your AI keys stay yours: Capture connects to
 ### Sharing, printing and delivery
 - **Instant QR code sharing**: guests scan to download their photo on their phone, from your own cloud storage.
 - **Email sharing** with your own email account, plus an optional opt-in to collect guest emails for your client's mailing list.
-- **Live Slideshow**: show shared event photos on a projector, TV or tablet as they come in. Sign in to your account, choose the event, enter its password. Encrypted end to end, so only you can open it.
+- **Live Slideshow**: show shared event photos on a projector, TV or tablet as they come in. Sign in to your account, choose the event, enter its password. Photos deleted at the booth leave the slideshow too. Encrypted end to end, so only you can open it.
 - **Dye-sublimation photo printing**: prints fill 4x6 paper in the right orientation, with optional multiple copies per guest. Tested with DNP printers.
 - **Guest payments**: charge guests per photo with your own Stripe account. Guests scan a QR code and pay on their phone; the photo, its prints and its AI styles unlock on the booth by themselves, and the money goes straight to you.
 - **On-screen keyboard** for guests (QWERTY and AZERTY).
@@ -84,6 +84,11 @@ Each release lists the installer's SHA-256 checksum so you can verify your downl
 ---
 
 ## Release notes
+
+### [1.1.3](https://github.com/LeRobotBooth/capture-releases/releases/tag/v1.1.3)
+- **Spoken voices** work again on new installations and after downloading a voice.
+- **Live Slideshow**: deleting a photo in the gallery now removes it from the slideshow too.
+- **AI photos**: a clearer "ready" button that opens the AI photo, and the gallery shows new AI photos right away.
 
 ### [1.1.2](https://github.com/LeRobotBooth/capture-releases/releases/tag/v1.1.2)
 - **Automatic greeting** now works with Always Listening, and greets each visitor once.
